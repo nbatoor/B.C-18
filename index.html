@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{text-align:center;font-family:Arial;}
+#msg{color:rgb(3, 86, 87);}
+</style>
+</head>
+
+<body>
+
+<h2>Error</h2>
+<button onclick="test()">Click</button>
+<p id="msg"></p>
+
+<script>
+function test(){
+try{
+let x = y + 5; 
+}
+catch(err){
+document.getElementById("msg").innerHTML = "Error: " + err.message;
+}
+}
+</script>
+
+</body>
+</html>
